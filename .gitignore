@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+historial_matematicas.txt
+config_calculadora.json
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
